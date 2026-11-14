@@ -1,54 +1,497 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090b12">
-<meta name="description" content="Praveen Raj Savarapu — Mechanical engineering student, digital builder and creative problem-solver at ANITS, Visakhapatnam.">
-<title>Praveen Raj Savarapu — Beyond the Surface</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#090b12;--panel:#101522;--panel2:#151c2b;--ink:#f2f4f8;--muted:#9ba5b8;--line:#273044;--violet:#a78bfa;--cyan:#71d9d0;--mono:'DM Mono',monospace;--sans:'Manrope',sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.16;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(180deg,#000,transparent 80%)}
-.ambient{position:fixed;z-index:0;inset:0;pointer-events:none;background:radial-gradient(600px circle at 15% 10%,#5941a326,transparent 65%),radial-gradient(550px circle at 88% 40%,#1a8c8720,transparent 65%)}
-header,.wrap,footer{position:relative;z-index:1}.top{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 7vw;border-bottom:1px solid #ffffff12;background:#090b12d9;backdrop-filter:blur(18px);position:sticky;top:0;z-index:20}.brand{font-size:14px;font-weight:800;letter-spacing:.08em}.brand span{color:var(--violet)}nav{display:flex;align-items:center;gap:26px;color:var(--muted);font:10px var(--mono);letter-spacing:.08em}nav a:hover{color:var(--cyan)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:9px 12px}
-.hero{min-height:calc(100svh - 78px);display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:7vw;padding:90px 10vw 105px;position:relative}.eyebrow{font:10px var(--mono);letter-spacing:.19em;text-transform:uppercase;color:var(--cyan)}.eyebrow:before{content:"";display:inline-block;width:26px;height:1px;background:var(--cyan);vertical-align:middle;margin:0 12px 3px 0}
-h1{font-size:clamp(52px,7.5vw,104px);line-height:.98;letter-spacing:-.075em;margin:25px 0 22px;font-weight:800}h1 span{display:block;color:var(--violet)}.lead{font-size:clamp(17px,2vw,22px);color:#c6cddd;line-height:1.6;max-width:580px}.intro-copy{font-size:13px;line-height:2;color:var(--muted);max-width:560px;margin:22px 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:14px 18px;border:1px solid var(--line);border-radius:5px;font:10px var(--mono);letter-spacing:.08em;transition:.25s}.btn.primary{background:var(--violet);border-color:var(--violet);color:#100d1c}.btn:hover{transform:translateY(-3px);border-color:var(--cyan);color:var(--cyan)}.btn.primary:hover{background:var(--cyan);color:#071011;border-color:var(--cyan)}
-.visual{height:min(540px,65vw);min-height:390px;position:relative;display:grid;place-items:center}.orbit{position:absolute;border:1px solid #a78bfa35;border-radius:50%;width:min(39vw,430px);aspect-ratio:1;animation:spin 34s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 20px var(--cyan)}.orbit:before{top:13%;left:15%}.orbit:after{right:7%;bottom:24%;background:var(--violet);box-shadow:0 0 20px var(--violet)}.orbit.two{width:min(48vw,520px);border-style:dashed;border-color:#71d9d01d;animation-direction:reverse;animation-duration:55s}.core{width:min(65%,310px);aspect-ratio:.82;border:1px solid #a78bfa66;border-radius:180px 180px 14px 14px;background:linear-gradient(155deg,#20283b,#111725 60%,#0c111b);box-shadow:0 30px 90px #0009,0 0 80px #8b5cf622,inset 0 0 40px #a78bfa12;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;position:relative;overflow:hidden}.core:before{content:"";position:absolute;inset:12px;border:1px solid #ffffff16;border-radius:180px 180px 8px 8px}.core-mark{font-size:clamp(50px,8vw,88px);font-weight:800;letter-spacing:-.1em;color:var(--ink)}.core-mark span{color:var(--violet)}.core small{font:9px var(--mono);letter-spacing:.16em;color:var(--cyan);margin-top:12px}.float-tag{position:absolute;padding:11px 14px;background:#101522e8;border:1px solid var(--line);border-radius:5px;font:9px var(--mono);letter-spacing:.08em;color:#cbd4e5;box-shadow:0 12px 30px #0006}.tag-a{top:14%;left:0}.tag-b{right:0;top:32%}.tag-c{bottom:13%;left:8%}.scroll-cue{position:absolute;bottom:25px;left:10vw;color:#69758b;font:9px var(--mono);letter-spacing:.16em}
-.section{padding:105px 10vw;border-top:1px solid #ffffff12}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:42px}.index{font:10px var(--mono);color:var(--cyan);letter-spacing:.16em}.section h2{font-size:clamp(36px,5vw,62px);letter-spacing:-.065em;line-height:1.05;margin:12px 0 0}.section h2 span{color:var(--violet)}.section-note{max-width:330px;color:var(--muted);font-size:12px;line-height:1.9}
-.about{display:grid;grid-template-columns:1.1fr .9fr;gap:8vw}.about p{color:var(--muted);font-size:13px;line-height:2.1;margin:0 0 17px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{padding:22px;border:1px solid var(--line);background:linear-gradient(140deg,#151c2b,#0d121d);min-height:115px}.stat b{font-size:24px;letter-spacing:-.06em;color:var(--cyan)}.stat small{display:block;margin-top:8px;color:var(--muted);font:9px var(--mono);letter-spacing:.1em}
-.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cap{padding:25px;border:1px solid var(--line);background:#101522b8;min-height:205px;transition:.3s}.cap:hover{transform:translateY(-5px);border-color:#a78bfa88;background:#151c2b}.cap .num{font:10px var(--mono);color:var(--cyan)}.cap h3{font-size:19px;letter-spacing:-.04em;margin:22px 0 10px}.cap p{font-size:11px;line-height:1.9;color:var(--muted);margin:0}
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{border:1px solid var(--line);background:linear-gradient(145deg,#141b29,#0c111b);padding:26px;min-height:285px;position:relative;overflow:hidden;transition:.3s}.project:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;right:-90px;top:-90px;background:var(--glow,#a78bfa);filter:blur(90px);opacity:.2;pointer-events:none}.project:hover{transform:translateY(-5px);border-color:#a78bfa88}.project-top{display:flex;justify-content:space-between;color:var(--cyan);font:9px var(--mono);letter-spacing:.12em}.project h3{font-size:27px;letter-spacing:-.06em;margin:35px 0 12px}.project p{font-size:12px;line-height:1.9;color:var(--muted);max-width:470px}.project a{display:inline-block;margin-top:17px;color:var(--violet);font:10px var(--mono);letter-spacing:.08em}.project a:hover{color:var(--cyan)}.project:nth-child(2){--glow:#71d9d0}.project:nth-child(3){--glow:#f59e0b}.project:nth-child(4){--glow:#a78bfa}
-.community{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.community-copy{color:var(--muted);font-size:13px;line-height:2}.wings{display:grid;grid-template-columns:1fr 1fr;gap:10px}.wing{border:1px solid var(--line);padding:17px;background:#101522}.wing b{font-size:12px}.wing small{display:block;color:var(--muted);font-size:10px;margin-top:7px}
-.timeline{border-left:1px solid #38445c;margin-left:7px;padding-left:28px}.milestone{position:relative;margin-bottom:28px}.milestone:before{content:"";position:absolute;left:-33px;top:4px;width:8px;height:8px;background:var(--violet);border-radius:50%;box-shadow:0 0 0 5px #a78bfa20}.milestone small{font:9px var(--mono);color:var(--cyan);letter-spacing:.12em}.milestone h3{font-size:17px;margin:8px 0}.milestone p{color:var(--muted);font-size:11px;line-height:1.8;margin:0}
-.contact{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:42px;border:1px solid #a78bfa55;background:radial-gradient(ellipse at 15% 10%,#a78bfa18,transparent 55%),#101522}.contact h2{font-size:clamp(38px,5vw,62px);letter-spacing:-.07em;margin:12px 0}.contact p{color:var(--muted);font-size:12px;line-height:1.8}.contact-links{display:flex;flex-direction:column;gap:14px;font:10px var(--mono);letter-spacing:.08em;color:var(--cyan)}.contact-links a:hover{color:var(--violet)}
-footer{padding:28px 10vw;display:flex;justify-content:space-between;gap:15px;color:#68758b;font:9px var(--mono);letter-spacing:.08em;border-top:1px solid #ffffff12}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:800px){.top{padding:0 6vw}.menu{display:block}nav{display:none;position:absolute;top:77px;left:0;right:0;padding:22px 7vw;background:#0d111c;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.hero{grid-template-columns:1fr;padding:75px 7vw 90px;gap:15px}.visual{height:430px;min-height:0}.orbit{width:min(68vw,390px)}.orbit.two{width:min(82vw,470px)}.scroll-cue{left:7vw}.section{padding:78px 7vw}.about,.community{grid-template-columns:1fr;gap:30px}.cap-grid{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}.section-head{display:block}.section-note{margin-top:15px}}
-@media(max-width:520px){h1{font-size:clamp(48px,14vw,68px)}.visual{height:350px}.core{width:62%}.float-tag{font-size:8px;padding:9px}.tag-a{left:-2%}.tag-b{right:-2%}.projects{grid-template-columns:1fr}.cap-grid{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:16px}.contact{padding:26px}footer{display:block;line-height:2.2}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080706"><meta name="description" content="Praveen Raj Savarapu — Mechanical Engineering student, builder, and creative technologist at ANITS.">
+  <title>Praveen Raj Savarapu — Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Italiana&family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@1,500&display=swap');
+    *{margin:0;padding:0;box-sizing:border-box;user-select:none;cursor:none!important}
+    html,body{width:100%;margin:0;padding:0;background:#000;-ms-overflow-style:none;scrollbar-width:none}
+    body{min-height:900vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hidden;cursor:none}
+    ::-webkit-scrollbar{display:none;width:0}
+    #webgl{position:fixed;inset:0;width:100%;height:100%;z-index:1;outline:none}
+    .cursor-inner{position:fixed;top:0;left:0;width:6px;height:6px;border:2px solid #fff;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:9999}
+    .cursor-outer{position:fixed;top:0;left:0;width:40px;height:40px;border:1.5px solid rgba(255,255,255,.7);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:9998;transition:width .3s,height .3s,background .3s}
+    .cinematic-container{position:fixed;inset:0;width:100%;height:100%;z-index:10;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between;padding:0 60px 40px}
+    .main-header{display:flex;justify-content:space-between;align-items:center;width:100%;z-index:20;pointer-events:auto;padding:20px 0}
+    .brand{font-size:14px;font-weight:600;letter-spacing:4px;text-transform:uppercase}.brand small{display:block;font-size:8px;letter-spacing:3px;font-weight:300;opacity:.6;margin-top:4px}
+    .header-nav{display:flex;align-items:center;gap:24px}
+    .nav-link{color:#fff;text-decoration:none;font-size:10px;text-transform:uppercase;letter-spacing:2px;font-weight:500;transition:color .3s}
+    .nav-link:hover{color:#c99b69}
+    .nav-dot{width:3px;height:3px;background:rgba(255,255,255,.2);border-radius:50%}
+    .contact-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 24px;background:#fff;color:#000;text-decoration:none;font-size:10px;text-transform:uppercase;letter-spacing:1px;font-weight:600;border-radius:20px;transition:transform .3s,background .3s}
+    .btn-circle{display:inline-block;width:6px;height:6px;border:1px solid #000;border-radius:50%;background:transparent}
+    .contact-btn:hover{transform:scale(1.05);background:#f0f0f0}
+    .slide{position:absolute;bottom:12%;pointer-events:none;opacity:0;transition:opacity .75s ease}
+    .slide.active{pointer-events:auto;opacity:1}
+    #slide-1{left:0;width:100%}
+    #slide-1 .slide-title{margin-left:60px}
+    #slide-1 .desc-row{position:relative;display:flex;width:100%}
+    #slide-1 .col-1{margin-left:60px;width:calc(25vw - 60px);max-width:calc(25vw - 60px)}
+    #slide-1 .col-2{position:absolute;left:calc(25vw + 40px);width:calc(25vw - 60px);max-width:calc(25vw - 60px)}
+    #slide-2{left:0;width:100%}
+    #slide-2-img{position:fixed;top:90px;left:60px;width:calc(25vw - 60px);aspect-ratio:1/1;overflow:hidden;z-index:2;pointer-events:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.8s cubic-bezier(.16,1,.3,1),opacity .8s ease;opacity:0}
+    #slide-2-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 1.8s cubic-bezier(.16,1,.3,1)}
+    #slide-2-img.active{clip-path:inset(0 0 0 0);opacity:1}
+    #slide-2-img.active img{transform:scale(1)}
+    #slide-2 .slide-title{margin-left:calc(25vw + 40px)}
+    #slide-2 .slide-desc{margin-left:calc(50vw + 20px);width:calc(25vw - 60px);max-width:calc(25vw - 60px)}
+    #slide-3{left:50vw;width:42vw;max-width:42vw}
+    #slide-3 .slide-title{white-space:nowrap}
+    #slide-4{left:calc(25% + 40px);max-width:600px}
+    .slide-title{font-family:'Italiana',serif;font-size:clamp(56px,7.55vw,116px);line-height:1;font-weight:400;letter-spacing:2px;margin-bottom:20px;color:#fff6ed}
+    .slide-desc{font-size:16px;line-height:1.7;font-weight:300;color:#d1d5db;letter-spacing:.5px;opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.25,1,.5,1),transform .8s cubic-bezier(.25,1,.5,1);transition-delay:.4s}
+    .slide.active .slide-desc{opacity:1;transform:translateY(0)}
+    .slide-title .char{display:inline-block;opacity:0;transform:translateY(50px);filter:blur(12px);transition:opacity .8s cubic-bezier(.25,1,.5,1),transform .8s cubic-bezier(.25,1,.5,1),filter .8s cubic-bezier(.25,1,.5,1)}
+    .slide.active .slide-title .char{opacity:1;transform:translateY(0);filter:blur(0)}
+    .grid-horizontal-line{position:fixed;top:70px;left:0;right:0;width:100%;height:1px;background:rgba(255,255,255,.12);z-index:5;pointer-events:none}
+    .grid-lines{position:fixed;top:0;left:40px;right:40px;width:calc(100% - 80px);height:100vh;display:flex;justify-content:space-between;z-index:5;pointer-events:none}
+    .grid-line{position:relative;width:1px;height:100%;background:rgba(255,255,255,.12)}
+    .grid-line:nth-child(3){margin-top:70px;height:calc(100vh - 70px)}
+    .grid-dot{position:absolute;left:50%;transform:translate(-50%,-50%);width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35);box-shadow:0 0 4px rgba(255,255,255,.15)}
+    .story-dashes{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;gap:12px}
+    .story-dash{width:2px;height:40px;background:rgba(255,255,255,.15);border-radius:2px}
+    .story-dash-fill{width:100%;height:0%;background:#fff;border-radius:2px}
+    .slide-kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#c99b69;margin-bottom:18px}.slide-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;pointer-events:auto}.slide-links a,.inline-link{color:#e9c69e;text-decoration:none;border-bottom:1px solid rgba(233,198,158,.35);padding-bottom:3px;font-size:11px;letter-spacing:1px;text-transform:uppercase}.slide-links a:hover,.inline-link:hover{color:#fff;border-color:#fff}.slide-desc strong{color:#fff;font-weight:400}.loading-note{position:fixed;bottom:22px;right:60px;z-index:11;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.35);pointer-events:none;transition:opacity .5s}
+    .fallback-stage{position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse at 50% 55%,#21140b 0%,#080604 35%,#000 72%);pointer-events:none}
+    @media(max-width:800px){
+      .slide-kicker{font-size:8px;letter-spacing:2px}
+      #slide-1 .slide-kicker{margin-left:24px!important}
+      .slide-links{gap:8px 12px}
+      .slide-links a{font-size:9px}
+      .cinematic-container{padding:0 24px 28px}
+      .main-header{padding:18px 0}
+      .brand{font-size:11px;letter-spacing:3px}
+      .header-nav{gap:10px}
+      .nav-link{font-size:8px;letter-spacing:1px}
+      .nav-dot{display:none}
+      .contact-btn{padding:8px 12px;font-size:8px}
+      .slide{bottom:12%}
+      #slide-1 .slide-title{margin-left:24px}
+      #slide-1 .col-1{margin-left:24px;width:42vw;max-width:42vw}
+      #slide-1 .col-2{left:50vw;width:40vw;max-width:40vw}
+      #slide-2-img{left:24px;top:100px;width:34vw}
+      #slide-2 .slide-title{margin-left:40vw}
+      #slide-2 .slide-desc{margin-left:50vw;width:40vw;max-width:40vw}
+      #slide-3{left:50vw;width:42vw;max-width:42vw}
+      #slide-4{left:24px;right:24px}
+      .slide-title{font-size:clamp(48px,10vw,76px)}
+      .slide-desc{font-size:12px;line-height:1.6}
+      .grid-lines{left:20px;right:20px;width:calc(100% - 40px)}
+      .grid-horizontal-line{top:64px}
+      .loading-note{right:24px}
+    }
+    @media(max-width:520px){
+      .brand small{font-size:6px;letter-spacing:1.5px}
+      .slide-links{max-width:90vw}
+      .slide-desc{font-size:11px}
+      .header-nav{gap:8px}
+      .nav-link{font-size:7px;letter-spacing:.6px}
+      .header-actions{display:none}
+      .slide-title{font-size:clamp(44px,12vw,62px)}
+      #slide-1 .col-1{width:42vw;max-width:42vw}
+      #slide-1 .col-2{left:50vw;width:42vw;max-width:42vw}
+      #slide-2-img{width:34vw}
+      #slide-2 .slide-title{margin-left:38vw}
+      #slide-2 .slide-desc{margin-left:48vw;width:43vw;max-width:43vw}
+      #slide-3{left:48vw;width:44vw;max-width:44vw}
+      #slide-3 .slide-title{white-space:normal}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/examples/jsm/loaders/GLTFLoader.js": "https://unpkg.com/three@0.160.0/examples/jsm/loaders/GLTFLoader.js"
+      }
+    }
+  </script>
 </head>
-<body><div class="ambient"></div>
-<header class="top"><a class="brand" href="#home">PR<span>.</span> SAVARAPU</a><button class="menu" id="menu" aria-expanded="false">MENU</button><nav id="nav"><a href="#about">ABOUT</a><a href="#capabilities">CAPABILITIES</a><a href="#work">SELECTED WORK</a><a href="#community">COMMUNITY</a><a href="#contact">CONTACT</a></nav></header>
-<main class="wrap">
-<section class="hero" id="home"><div><div class="eyebrow">MECHANICAL ENGINEERING · DIGITAL BUILDING</div><h1>Beyond the<span>surface.</span></h1><div class="lead">I explore how things work — then build what could work better.</div><p class="intro-copy">I'm Praveen Raj Savarapu, a Mechanical Engineering student at ANITS, Visakhapatnam. My world sits between physical systems, digital experiences and ideas that deserve to become real.</p><div class="actions"><a class="btn primary" href="#work">EXPLORE MY WORK <span>↗</span></a><a class="btn" href="#contact">LET'S CONNECT <span>↗</span></a></div></div>
-<div class="visual" aria-label="Abstract engineering-inspired orbital artwork"><div class="orbit"></div><div class="orbit two"></div><div class="core"><div class="core-mark">PR<span>.</span></div><small>DESIGN · BUILD · ITERATE</small></div><div class="float-tag tag-a">01 / ENGINEERING</div><div class="float-tag tag-b">02 / DIGITAL</div><div class="float-tag tag-c">03 / CREATIVE THINKING</div></div><div class="scroll-cue">SCROLL TO EXPLORE ↓</div></section>
-<section class="section reveal" id="about"><div class="section-head"><div><div class="index">01 — THE PERSON</div><h2>Curiosity is my<br><span>starting point.</span></h2></div><p class="section-note">A multidisciplinary mindset, grounded in engineering and shaped by learning through building.</p></div><div class="about"><div><p>I'm pursuing B.Tech in Mechanical Engineering at Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam.</p><p>I enjoy moving between mechanical concepts, web development, AI exploration and visual design. I learn by making: understanding a problem, testing an approach and refining the result until it feels right.</p><p>I believe the best work happens when technical thinking meets imagination — and when an idea is taken beyond the surface.</p></div><div class="stats"><div class="stat"><b>ME</b><small>MECHANICAL ENGINEERING</small></div><div class="stat"><b>ANITS</b><small>VISAKHAPATNAM, INDIA</small></div><div class="stat"><b>BUILD</b><small>LEARN BY DOING</small></div><div class="stat"><b>U2C</b><small>CLUB MEMBER</small></div></div></div></section>
-<section class="section reveal" id="capabilities"><div class="section-head"><div><div class="index">02 — WHAT I EXPLORE</div><h2>Different tools.<br><span>One mindset.</span></h2></div><p class="section-note">My current areas of learning and exploration — a growing toolkit, not a list of claims.</p></div><div class="cap-grid"><article class="cap"><div class="num">01 / PHYSICAL</div><h3>Mechanical thinking</h3><p>Mechanical systems, component concepts, design exploration, dimensions and prototyping fundamentals.</p></article><article class="cap"><div class="num">02 / DIGITAL</div><h3>Web experiences</h3><p>Building responsive websites, shaping interfaces and taking ideas from a screen to a live deployment.</p></article><article class="cap"><div class="num">03 / EMERGING</div><h3>AI & experimentation</h3><p>Exploring practical AI concepts, automation and ways technology can make useful ideas accessible.</p></article><article class="cap"><div class="num">04 / VISUAL</div><h3>Creative direction</h3><p>Visual storytelling, photography, video editing and thoughtful presentation of ideas.</p></article><article class="cap"><div class="num">05 / PROCESS</div><h3>Problem solving</h3><p>Breaking complex tasks into manageable steps, testing, learning and iterating.</p></article><article class="cap"><div class="num">06 / COMMUNITY</div><h3>Team contribution</h3><p>Working with student communities, supporting creative initiatives and building shared digital spaces.</p></article></div></section>
-<section class="section reveal" id="work"><div class="section-head"><div><div class="index">03 — SELECTED WORK</div><h2>Ideas made<br><span>tangible.</span></h2></div><p class="section-note">A selection of digital projects and concepts. Open a project to explore the live work.</p></div><div class="projects">
-<article class="project"><div class="project-top"><span>01 / WEB · COMMUNITY</span><span>U2C</span></div><h3>U TOO CAN</h3><p>A digital home for the ANITS student club — bringing its identity, wings, activities and student community into one experience.</p><a href="https://u2cstudentsclub.vercel.app/" target="_blank" rel="noreferrer">VISIT PROJECT ↗</a></article>
-<article class="project"><div class="project-top"><span>02 / WEB · EDUCATION</span><span>MATH</span></div><h3>Math-break</h3><p>An academic learning project focused on making Engineering Mathematics resources and solutions easier to access.</p><a href="https://math-break.lovable.app/" target="_blank" rel="noreferrer">VISIT PROJECT ↗</a></article>
-<article class="project"><div class="project-top"><span>03 / CONCEPT · PRODUCTIVITY</span><span>OS</span></div><h3>BreakBreaker OS</h3><p>A productivity-focused digital concept exploring tools and workflows designed to help people move past distractions.</p><a href="https://breakbreakeros.vercel.app/" target="_blank" rel="noreferrer">VISIT PROJECT ↗</a></article>
-<article class="project"><div class="project-top"><span>04 / EXPLORATION · MECHANICAL</span><span>ME</span></div><h3>Engineering explorations</h3><p>Early-stage mechanical design ideas, physical-system concepts and hands-on learning through engineering coursework.</p><a href="mailto:savarapupraveenraj123@gmail.com?subject=Mechanical%20project%20discussion">DISCUSS AN IDEA ↗</a></article>
-</div></section>
-<section class="section reveal" id="community"><div class="section-head"><div><div class="index">04 — COMMUNITY</div><h2>U TOO CAN.<br><span>More than a club.</span></h2></div><p class="section-note">A student community at ANITS that encourages talent beyond academics.</p></div><div class="community"><div class="community-copy">Established on 7 October 2016 by Mechanical Engineering students at ANITS, U TOO CAN brings together students with different interests and talents. My official role is Club Member, contributing to the club's digital presence and creative work.<br><br>Six wings create space for students to explore, collaborate and express themselves.</div><div class="wings"><div class="wing"><b>Lit_Cite</b><small>Photography & videography</small></div><div class="wing"><b>Creative Pods</b><small>Artistic expression</small></div><div class="wing"><b>Innovation Cell</b><small>Ideas & innovation</small></div><div class="wing"><b>Cultural Club</b><small>Culture & performance</small></div><div class="wing"><b>Sports Club</b><small>Sports & teamwork</small></div><div class="wing"><b>Writers Hub</b><small>Writing & storytelling</small></div></div></div></section>
-<section class="section reveal" id="journey"><div class="section-head"><div><div class="index">05 — THE JOURNEY</div><h2>Always in<br><span>progress.</span></h2></div><p class="section-note">A snapshot of the path so far — with plenty still ahead.</p></div><div class="timeline"><div class="milestone"><small>2025 — 2029</small><h3>B.Tech · Mechanical Engineering</h3><p>Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam.</p></div><div class="milestone"><small>STUDENT COMMUNITY</small><h3>U TOO CAN · Club Member</h3><p>Contributing to student initiatives, digital presence and creative work.</p></div><div class="milestone"><small>ONGOING</small><h3>Building & experimenting</h3><p>Developing web projects, exploring AI concepts and learning through practical engineering work.</p></div></div></section>
-<section class="section reveal" id="contact"><div class="contact"><div><div class="index">06 — START A CONVERSATION</div><h2>Have an idea?<br><span>Let's build.</span></h2><p>Open to interesting projects, collaborations and conversations about engineering, technology and creative work.</p></div><div class="contact-links"><a href="mailto:savarapupraveenraj123@gmail.com">EMAIL ↗</a><a href="https://www.linkedin.com/in/praveen-raj-savarapu-b418a6395" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/savarapupraveenraj123-code" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.instagram.com/the_praaveen" target="_blank" rel="noreferrer">INSTAGRAM ↗</a></div></div></section>
-</main><footer><span>© 2026 PRAVEEN RAJ SAVARAPU</span><span>BEYOND THE SURFACE — ALWAYS BUILDING</span><a href="#home">BACK TO TOP ↑</a></footer>
-<script>
-const menu=document.getElementById('menu'),nav=document.getElementById('nav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'CLOSE':'MENU'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='MENU'}));
-const items=document.querySelectorAll('.reveal');if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});items.forEach(el=>io.observe(el))}else items.forEach(el=>el.classList.add('in'));
-</script></body></html>
+<body>
+  <div class="fallback-stage"></div>
+  <div class="cursor-inner"></div>
+  <div class="cursor-outer"></div>
+
+  <div class="cinematic-container">
+    <header class="main-header">
+      <a class="brand" href="#slide-1" style="color:inherit;text-decoration:none">PR.SAVARAPU<small>MECHANICAL · CREATIVE · DIGITAL</small></a>
+      <nav class="header-nav" aria-label="Portfolio sections">
+        <a href="#slide-1" class="nav-link">Intro</a><span class="nav-dot"></span>
+        <a href="#slide-2" class="nav-link">About</a><span class="nav-dot"></span>
+        <a href="#slide-3" class="nav-link">Work</a><span class="nav-dot"></span>
+        <a href="#slide-4" class="nav-link">Connect</a>
+      </nav>
+      <div class="header-actions"><a href="mailto:savarapupraveenraj123@gmail.com" class="contact-btn">Let’s talk <span class="btn-circle"></span></a></div>
+    </header>
+
+    <section class="slide active" id="slide-1">
+      <div class="slide-kicker" style="margin-left:60px">Portfolio · 2026</div>
+      <h2 class="slide-title">Praveen Raj<br>Savarapu</h2>
+      <div class="desc-row">
+        <p class="slide-desc col-1"><strong>Mechanical Engineering student</strong> at ANITS, interested in building things that connect engineering, technology and design.</p>
+        <p class="slide-desc col-2">I turn ideas into practical projects — from websites and AI concepts to student-community experiences. Always learning, experimenting and building.</p>
+      </div>
+    </section>
+    <div class="slide-image-mask" id="slide-2-img"><img src="https://api.getlayers.ai/storage/v1/object/public/public/assets/laocoon-59f84455c6/1.png" alt="Editorial Concept"></div>
+    <section class="slide" id="slide-2">
+      <div class="slide-kicker">01 / The person behind the work</div>
+      <h2 class="slide-title">Built by<br>Curiosity</h2>
+      <p class="slide-desc">I’m pursuing <strong>B.Tech Mechanical Engineering at ANITS</strong> (2025–2029), while exploring web development, AI, visual storytelling and hands-on engineering. I’m also a <strong>U TOO CAN — Students Club member</strong>, contributing to student-led creativity and events.</p>
+      <div class="slide-links">
+        <a href="https://www.linkedin.com/in/praveen-raj-savarapu-b418a6395" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/savarapupraveenraj123-code" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a href="https://www.instagram.com/the_praaveen" target="_blank" rel="noreferrer">Instagram ↗</a>
+      </div>
+    </section>
+    <section class="slide" id="slide-3">
+      <div class="slide-kicker">02 / Selected projects</div>
+      <h2 class="slide-title">Ideas into<br>Reality</h2>
+      <p class="slide-desc"><strong>Math-break</strong> — an Engineering Mathematics learning resource. <strong>BreakBreakerOS</strong> — a focused digital productivity concept. <strong>U TOO CAN</strong> — student-club website and community work. <strong>Engineering Prototypes</strong> — exploring practical mechanical ideas. Also involved in Student Tribe × ANITS, AI for Vizag Buildathon 2026 and a campus ambassador experience.</p>
+      <div class="slide-links">
+        <a href="https://breakbreakeros.vercel.app" target="_blank" rel="noreferrer">BreakBreakerOS ↗</a>
+        <a href="https://github.com/savarapupraveenraj123-code" target="_blank" rel="noreferrer">Project archive ↗</a>
+      </div>
+    </section>
+    <section class="slide" id="slide-4">
+      <div class="slide-kicker">03 / What I bring</div>
+      <h2 class="slide-title">Make<br>Something Matter</h2>
+      <p class="slide-desc"><strong>Mechanical:</strong> engineering fundamentals, design exploration and prototyping. <strong>Digital:</strong> web development, AI concepts and GitHub workflows. <strong>Creative:</strong> visual design, content and storytelling. Open to collaborations, student projects and opportunities to learn by building.</p>
+      <div class="slide-links">
+        <a href="mailto:savarapupraveenraj123@gmail.com">Email me ↗</a>
+        <a href="https://www.linkedin.com/in/praveen-raj-savarapu-b418a6395" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a>
+      </div>
+    </section>
+  </div>
+
+  <div class="grid-horizontal-line"></div>
+  <div class="grid-lines">
+    <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+    <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+    <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+    <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+    <div class="grid-line story-progress-container">
+      <div class="grid-dot top"></div><div class="grid-dot bottom"></div>
+      <div class="story-dashes">
+        <div class="story-dash"><div class="story-dash-fill" id="dash-fill-1"></div></div>
+        <div class="story-dash"><div class="story-dash-fill" id="dash-fill-2"></div></div>
+        <div class="story-dash"><div class="story-dash-fill" id="dash-fill-3"></div></div>
+        <div class="story-dash"><div class="story-dash-fill" id="dash-fill-4"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="loading-note" id="loading-note">Praveen Raj Savarapu · loading experience</div>
+  <noscript><div style="position:fixed;z-index:30;bottom:16px;left:20px;color:#fff;font:12px Outfit,sans-serif">Enable JavaScript to experience the interactive portfolio.</div></noscript>
+  <canvas id="webgl"></canvas>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+
+    const ASSET_BASE_URL = "https://api.getlayers.ai/storage/v1/object/public/public/assets/laocoon-59f84455c6";
+    const canvas = document.querySelector('#webgl');
+    let scene, camera, renderer, gltfModel, modelPivot, mixer, bgMaterial, sparkParticles;
+    const clock = new THREE.Clock();
+    let currentScroll = 0;
+    let mouseX = 0, mouseY = 0, targetMouseX = 0, targetMouseY = 0;
+    let cursorX = window.innerWidth/2, cursorY = window.innerHeight/2;
+    let outerCursorX = cursorX, outerCursorY = cursorY;
+    const shaderUniforms = {
+      uTime:{value:0},
+      uResolution:{value:new THREE.Vector2(window.innerWidth,window.innerHeight)},
+      uMouse:{value:new THREE.Vector2(0,0)},
+      uScroll:{value:0}
+    };
+    const sparkCount = 450;
+    const sparkData = [];
+    const sizes = {width:window.innerWidth,height:window.innerHeight};
+
+    function createBackgroundShader(){
+      const vertexShader = `
+        varying vec2 vUv;
+        void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}
+      `;
+      const fragmentShader = `
+        varying vec2 vUv;
+        uniform float uTime;
+        uniform vec2 uResolution;
+        uniform vec2 uMouse;
+        uniform float uScroll;
+        float hash(float n){return fract(sin(n)*43758.5453123);}
+        float noise(in vec3 x){
+          vec3 p=floor(x);vec3 f=fract(x);f=f*f*(3.0-2.0*f);
+          float n=p.x+p.y*57.0+113.0*p.z;
+          return mix(mix(mix(hash(n+0.0),hash(n+1.0),f.x),mix(hash(n+57.0),hash(n+58.0),f.x),f.y),
+                     mix(mix(hash(n+113.0),hash(n+114.0),f.x),mix(hash(n+170.0),hash(n+171.0),f.x),f.y),f.z);
+        }
+        void main(){
+          vec2 uv=(gl_FragCoord.xy-0.5*uResolution.xy)/uResolution.y;
+          float aspect=uResolution.x/uResolution.y;
+          float time=uTime*0.08;float scroll=uScroll;
+          float angle1=0.6,angle2=-0.7,angle3=1.2;
+          float freq1=2.4,freq2=3.2,freq3=4.0;
+          float scrollDeform=scroll*5.0;
+          vec2 warpedUv=uv;
+          warpedUv.x+=sin(uv.y*2.5+time*0.2+scrollDeform)*0.35;
+          warpedUv.y+=cos(uv.x*2.5-time*0.15-scrollDeform*0.8)*0.35;
+          warpedUv.x+=sin(uv.y*1.2-time*0.1-scrollDeform*1.5)*0.25;
+          warpedUv.y+=cos(uv.x*1.2+time*0.18+scrollDeform*1.2)*0.25;
+          vec2 scrollDrift=vec2(scroll*0.04,-scroll*0.02);
+          vec2 mouseShift=vec2(uMouse.x*aspect*0.05,uMouse.y*0.05);
+          warpedUv+=scrollDrift+mouseShift;
+          vec2 dir1=vec2(cos(angle1),sin(angle1));
+          vec2 dir2=vec2(cos(angle2),sin(angle2));
+          vec2 dir3=vec2(cos(angle3),sin(angle3));
+          float w1=sin(dot(warpedUv,dir1)*freq1+time);
+          float w2=cos(dot(warpedUv,dir2)*freq2-time*1.4+w1*0.4);
+          float w3=sin(dot(warpedUv,dir3)*freq3+time*1.8+w2*0.5);
+          float waveField=w1*0.50+w2*0.35+w3*0.15;
+          float wideSheen=pow(max(0.0,1.0-abs(waveField-0.1)),2.5);
+          float crispSpecular=pow(max(0.0,1.0-abs(waveField-0.15)),8.0);
+          float crest=wideSheen*0.5+crispSpecular*0.9;
+          vec3 c0_shadow=vec3(0.0010,0.0006,0.0004);
+          vec3 c0_wave1=vec3(0.085,0.040,0.015);
+          vec3 c0_wave2=vec3(0.050,0.022,0.008);
+          vec3 c0_crest=vec3(0.45,0.30,0.18);
+          vec3 c1_shadow=vec3(0.0004,0.0006,0.0012);
+          vec3 c1_wave1=vec3(0.015,0.035,0.065);
+          vec3 c1_wave2=vec3(0.008,0.020,0.045);
+          vec3 c1_crest=vec3(0.18,0.35,0.55);
+          float t=smoothstep(0.0,1.0,scroll);
+          vec3 colShadow=mix(c0_shadow,c1_shadow,t);
+          vec3 colWave1=mix(c0_wave1,c1_wave1,t);
+          vec3 colWave2=mix(c0_wave2,c1_wave2,t);
+          vec3 colCrest=mix(c0_crest,c1_crest,t);
+          vec3 color=colShadow;
+          color=mix(color,colWave2,smoothstep(-0.6,0.2,waveField));
+          color=mix(color,colWave1,smoothstep(0.0,0.8,waveField));
+          color+=colCrest*crest*1.4;
+          float vignette=1.0-dot(uv,uv)*0.12;
+          color*=vignette;
+          gl_FragColor=vec4(color,1.0);
+        }
+      `;
+      bgMaterial = new THREE.ShaderMaterial({vertexShader,fragmentShader,uniforms:shaderUniforms,depthWrite:false,depthTest:false});
+      const bgMesh = new THREE.Mesh(new THREE.PlaneGeometry(30,30),bgMaterial);
+      bgMesh.position.set(0,0,-8);bgMesh.renderOrder=-10;camera.add(bgMesh);
+    }
+
+    function createSparkTexture(){
+      const c=document.createElement('canvas');c.width=16;c.height=16;
+      const ctx=c.getContext('2d');const gradient=ctx.createRadialGradient(8,8,0,8,8,8);
+      gradient.addColorStop(0,'rgba(255,255,255,1)');
+      gradient.addColorStop(.25,'rgba(255,255,255,.85)');
+      gradient.addColorStop(.6,'rgba(255,255,255,.3)');
+      gradient.addColorStop(1,'rgba(0,0,0,0)');
+      ctx.fillStyle=gradient;ctx.fillRect(0,0,16,16);
+      return new THREE.CanvasTexture(c);
+    }
+
+    function createSparks(){
+      const geometry=new THREE.BufferGeometry();
+      const positions=new Float32Array(sparkCount*3);
+      const colors=new Float32Array(sparkCount*3);
+      for(let i=0;i<sparkCount;i++){
+        positions[i*3]=(Math.random()-.5)*6.5;
+        positions[i*3+1]=(Math.random()-.5)*5-.5;
+        positions[i*3+2]=(Math.random()-.5)*6.5;
+        if(Math.random()<.6){
+          colors[i*3]=1;colors[i*3+1]=.4+Math.random()*.15;colors[i*3+2]=.05+Math.random()*.1;
+        }else{
+          colors[i*3]=.55+Math.random()*.15;colors[i*3+1]=.82+Math.random()*.12;colors[i*3+2]=1;
+        }
+        sparkData.push({
+          speedX:(Math.random()-.5)*.4,
+          speedY:.15+Math.random()*.3,
+          speedZ:(Math.random()-.5)*.4,
+          swaySpeed:.5+Math.random()*1.5,
+          swayRadius:.05+Math.random()*.15,
+          phase:Math.random()*Math.PI*2
+        });
+      }
+      geometry.setAttribute('position',new THREE.BufferAttribute(positions,3));
+      geometry.setAttribute('color',new THREE.BufferAttribute(colors,3));
+      const material=new THREE.PointsMaterial({size:.025,vertexColors:true,transparent:true,opacity:.85,blending:THREE.AdditiveBlending,depthWrite:false,map:createSparkTexture()});
+      sparkParticles=new THREE.Points(geometry,material);scene.add(sparkParticles);
+    }
+
+    function loadModel(){
+      const loader=new GLTFLoader();
+      loader.load(ASSET_BASE_URL+'/bronze_horse.glb',(gltf)=>{
+        gltfModel=gltf.scene;modelPivot=new THREE.Group();scene.add(modelPivot);modelPivot.add(gltfModel);
+        gltfModel.traverse(child=>{
+          if(child.isMesh){
+            child.castShadow=true;child.receiveShadow=true;
+            if(child.material){
+              child.material.roughness=.42;child.material.metalness=.92;child.material.flatShading=false;
+              if(child.material.map)child.material.map.anisotropy=16;
+            }
+          }
+        });
+        if(gltf.animations?.length){
+          mixer=new THREE.AnimationMixer(gltfModel);
+          gltf.animations.forEach(clip=>mixer.clipAction(clip).play());
+        }
+        const boxInitial=new THREE.Box3().setFromObject(gltfModel);
+        const sizeInitial=boxInitial.getSize(new THREE.Vector3());
+        const maxDim=Math.max(sizeInitial.x,sizeInitial.y,sizeInitial.z);
+        const targetScale=3.5/(maxDim>.0001?maxDim:1);
+        gltfModel.scale.setScalar(targetScale);gltfModel.updateMatrixWorld(true);
+        const boxScaled=new THREE.Box3().setFromObject(gltfModel);
+        const centerScaled=boxScaled.getCenter(new THREE.Vector3());
+        gltfModel.position.sub(centerScaled);modelPivot.position.y=-.4;
+        const note=document.getElementById('loading-note');if(note)note.style.opacity='0';
+      },undefined,error=>{
+        console.error('Error loading 3D artwork:',error);
+        const note=document.getElementById('loading-note');if(note)note.textContent='3D artwork unavailable · check connection';
+      });
+    }
+
+    function onWindowResize(){
+      if(!camera||!renderer)return;
+      sizes.width=window.innerWidth;sizes.height=window.innerHeight;
+      camera.aspect=sizes.width/sizes.height;camera.updateProjectionMatrix();
+      renderer.setSize(sizes.width,sizes.height);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+      shaderUniforms.uResolution.value.set(sizes.width,sizes.height);
+    }
+
+    function splitTitlesIntoChars(){
+      document.querySelectorAll('.slide-title').forEach(title=>{
+        const parts=title.innerHTML.split(/(<br\s*\/?>)/i);let newHTML='',delayCounter=0;
+        parts.forEach(part=>{
+          if(part.toLowerCase().startsWith('<br'))newHTML+=part;
+          else for(let i=0;i<part.length;i++){
+            if(part[i]===' ')newHTML+=' ';
+            else{
+              const safe=part[i].replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+              newHTML+=`<span class="char" style="transition-delay:${delayCounter*.035}s">${safe}</span>`;
+              delayCounter++;
+            }
+          }
+        });
+        title.innerHTML=newHTML;
+      });
+    }
+
+    function updateGridDots(scroll){
+      document.querySelectorAll('.grid-dot').forEach((dot,i)=>{
+        const startY=(i*17)%80+10;let speed=90+(i*55)%180;if(i%2===0)speed=-speed;
+        let y=startY+scroll*speed;y=((y%100)+100)%100;dot.style.top=`${y}%`;
+      });
+    }
+
+    function updateSlides(scroll){
+      for(let i=1;i<=4;i++){
+        const fill=document.getElementById(`dash-fill-${i}`);
+        if(fill){
+          const start=(i-1)*.25,end=i*.25;
+          let progress=(scroll-start)/(end-start);progress=Math.max(0,Math.min(1,progress));
+          fill.style.height=`${progress*100}%`;
+        }
+      }
+      const active=(value,start,end)=>value>=start&&value<=end;
+      document.getElementById('slide-1')?.classList.toggle('active',active(scroll,-.10,.12));
+      const active2=active(scroll,.28,.40);
+      document.getElementById('slide-2')?.classList.toggle('active',active2);
+      document.getElementById('slide-2-img')?.classList.toggle('active',active2);
+      document.getElementById('slide-3')?.classList.toggle('active',active(scroll,.56,.68));
+      document.getElementById('slide-4')?.classList.toggle('active',active(scroll,.84,1.05));
+    }
+
+    function setupNavigation(){
+      const targetScrolls=[0,.34,.62,.94];
+      document.querySelectorAll('.nav-link').forEach((link,index)=>{
+        link.addEventListener('click',e=>{
+          e.preventDefault();
+          const maxScroll=document.documentElement.scrollHeight-window.innerHeight;
+          window.scrollTo({top:maxScroll*targetScrolls[index],behavior:'smooth'});
+        });
+      });
+    }
+
+    function animate(){
+      requestAnimationFrame(animate);
+      const deltaTime=Math.min(clock.getDelta(),.05);
+      if(mixer)mixer.update(deltaTime);
+      const maxScroll=document.documentElement.scrollHeight-window.innerHeight;
+      const scrollTop=window.scrollY!==undefined?window.scrollY:(window.pageYOffset??document.documentElement.scrollTop);
+      const targetScroll=maxScroll>0?scrollTop/maxScroll:0;
+      currentScroll+=(targetScroll-currentScroll)*.025;
+      mouseX+=(targetMouseX-mouseX)*.05;mouseY+=(targetMouseY-mouseY)*.05;
+      outerCursorX+=(cursorX-outerCursorX)*.2;outerCursorY+=(cursorY-outerCursorY)*.2;
+      const outer=document.querySelector('.cursor-outer');
+      if(outer){outer.style.left=`${outerCursorX}px`;outer.style.top=`${outerCursorY}px`;}
+      if(modelPivot){modelPivot.rotation.y=mouseX*.25;modelPivot.rotation.x=mouseY*.15;}
+      if(sparkParticles){
+        const positions=sparkParticles.geometry.attributes.position.array;
+        const time=clock.getElapsedTime();const scrollVelocity=Math.abs(targetScroll-currentScroll);
+        const speedMultiplier=1+scrollVelocity*9,turbulence=scrollVelocity*.8;
+        for(let i=0;i<sparkCount;i++){
+          const idx=i*3,data=sparkData[i];
+          positions[idx]+=data.speedX*deltaTime*speedMultiplier;
+          positions[idx+1]+=data.speedY*deltaTime*speedMultiplier;
+          positions[idx+2]+=data.speedZ*deltaTime*speedMultiplier;
+          const currentSway=data.swayRadius*(1+turbulence*4);
+          positions[idx]+=Math.sin(time*data.swaySpeed+data.phase)*currentSway*deltaTime;
+          positions[idx+2]+=Math.cos(time*data.swaySpeed+data.phase)*currentSway*deltaTime;
+          if(positions[idx+1]>3||Math.abs(positions[idx])>3.5||Math.abs(positions[idx+2])>3.5){
+            positions[idx+1]=-2.5;positions[idx]=(Math.random()-.5)*3;positions[idx+2]=(Math.random()-.5)*3;
+          }
+        }
+        sparkParticles.geometry.attributes.position.needsUpdate=true;
+      }
+      const phi=currentScroll*Math.PI*2;
+      const y=.35+Math.sin(currentScroll*Math.PI)*.8;
+      const radius=4.2-Math.sin(currentScroll*Math.PI)*.6;
+      const x=radius*Math.sin(phi),z=radius*Math.cos(phi);
+      const transitionProgress=Math.min(1,currentScroll/.28);
+      const easeFactor=(Math.cos(transitionProgress*Math.PI)+1)*.5;
+      const lookAtXOffset=-.9*easeFactor;
+      const targetLookAt=new THREE.Vector3(lookAtXOffset,-.15,0);
+      const targetPos=new THREE.Vector3(x,y,z);
+      camera.position.lerp(targetPos,.025);camera.lookAt(targetLookAt);
+      shaderUniforms.uTime.value=clock.getElapsedTime();
+      shaderUniforms.uMouse.value.set(mouseX,-mouseY);
+      shaderUniforms.uScroll.value=currentScroll;
+      updateSlides(currentScroll);updateGridDots(currentScroll);
+      renderer.render(scene,camera);
+    }
+
+    function init(){
+      splitTitlesIntoChars();
+      scene=new THREE.Scene();scene.background=new THREE.Color('#000000');scene.fog=new THREE.FogExp2('#000000',.01);
+      camera=new THREE.PerspectiveCamera(50,sizes.width/sizes.height,.1,100);
+      camera.position.set(0,.2,3);scene.add(camera);
+      createBackgroundShader();
+      renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'high-performance'});
+      renderer.setSize(sizes.width,sizes.height);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+      renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+      renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=2.2;
+      scene.add(new THREE.AmbientLight('#ffffff',.1));
+      const keyLight=new THREE.SpotLight('#ffffff',18);
+      keyLight.position.set(4,6,3);keyLight.angle=Math.PI/4;keyLight.penumbra=.9;keyLight.castShadow=true;
+      keyLight.shadow.mapSize.width=2048;keyLight.shadow.mapSize.height=2048;
+      keyLight.shadow.camera.near=1;keyLight.shadow.camera.far=15;keyLight.shadow.bias=-.001;scene.add(keyLight);
+      const rimLight=new THREE.DirectionalLight('#e3f2ff',10);rimLight.position.set(-5,3,-4);scene.add(rimLight);
+      const fillLight=new THREE.DirectionalLight('#fff3e6',.8);fillLight.position.set(-2,-4,2);scene.add(fillLight);
+      createSparks();loadModel();onWindowResize();animate();setupNavigation();
+    }
+
+    window.addEventListener('mousemove',event=>{
+      cursorX=event.clientX;cursorY=event.clientY;
+      const inner=document.querySelector('.cursor-inner');
+      if(inner){inner.style.left=`${cursorX}px`;inner.style.top=`${cursorY}px`;}
+      targetMouseX=event.clientX/window.innerWidth*2-1;
+      targetMouseY=event.clientY/window.innerHeight*2-1;
+    });
+    window.addEventListener('resize',onWindowResize);
+    window.addEventListener('DOMContentLoaded',init,{once:true});
+  </script>
+</body>
+</html>
